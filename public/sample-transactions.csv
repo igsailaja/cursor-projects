@@ -1,0 +1,13 @@
+date,description,amount,category,accountId,bankId
+2025-10-01,Paycheck,3200,Income,acc_dcu_chk,dcu
+2025-10-02,Rent,-1800,Housing,acc_dcu_chk,dcu
+2025-10-03,Groceries,-86.45,Food,acc_citi_cc,citibank
+2025-10-03,Utilities,-120.12,Utilities,acc_bofa_chk,bankofamerica
+2025-10-04,Gas,-45.30,Transport,acc_wf_chk,wellsfargo
+2025-10-05,Interest,5.12,Income,acc_dcu_sav,dcu
+2025-10-05,Interest,5.12,Income,acc_dcu_sav,dcu
+2025-10-06,Online Purchase,-129.99,Shopping,acc_citi_cc,citibank
+2025-10-07,Online Purchase,-129.99,Shopping,acc_citi_cc,citibank
+2025-10-08,Online Purchase,-129.99,Shopping,acc_citi_cc,citibank
+2025-10-01,Paycheck,3200,Income,acc_dcu_chk,dcu
+2025-10-02,Rent,-1800,Housing,acc_dcu_chk,dcu
